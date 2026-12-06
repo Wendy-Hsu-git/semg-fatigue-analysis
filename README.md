@@ -4,7 +4,9 @@ Undergraduate capstone project at NYCU Mechanical Engineering. Converts surface 
 
 ## Demo
 
-https://github.com/user-attachments/assets/你的影片ID
+[![Demo video](https://img.youtube.com/vi/https://youtube.com/shorts/xhzf4rtjwDo?feature=share/maxresdefault.jpg)](https://youtube.com/shorts/xhzf4rtjwDo?feature=share)
+
+<sub>Click the thumbnail to watch on YouTube (unlisted).</sub>
 
 ## Poster
 
